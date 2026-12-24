@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="344" viewBox="0 0 840 344" role="img" aria-label="Vinícius Bueno Costa, Shopify Engineer and Software Engineering Manager">
+<style>
+text{font:16px ui-monospace,'Geist Mono',SFMono-Regular,Menlo,Consolas,monospace}
+.ink{fill:#ededed}.muted{fill:#9a9a9a}.dim{fill:#7d7d7d}.live{fill:#3ddc84}
+.l{opacity:0;animation:in .3s ease forwards}.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes in{to{opacity:1}}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l{opacity:1;animation:none}.cur{animation:none}}
+</style>
+<rect x=".5" y=".5" width="839" height="343" rx="10" fill="#0a0a0a" stroke="#2a2a2a"/>
+<path d="M0 40H840" stroke="#1f1f1f"/>
+<circle cx="24" cy="20" r="4" fill="#3ddc84"/>
+<text x="40" y="25" class="dim" style="font-size:13px">vini — zsh</text>
+<text x="812" y="25" text-anchor="end" class="dim" style="font-size:13px">Rio de Janeiro · UTC-3</text>
+<text class="l" x="28" y="88" style="animation-delay:0.2s"><tspan class="live">vini@buenno</tspan><tspan class="dim">:~$ </tspan><tspan class="ink">whoami</tspan></text>
+<text class="l" x="28" y="116" style="animation-delay:0.7s"><tspan class="ink">Vinícius Bueno Costa</tspan></text>
+<text class="l" x="28" y="144" style="animation-delay:1.1s"><tspan class="muted">Shopify Engineer · Software Engineering Manager</tspan></text>
+<text class="l" x="28" y="182" style="animation-delay:1.6s"><tspan class="live">vini@buenno</tspan><tspan class="dim">:~$ </tspan><tspan class="ink">cat focus</tspan></text>
+<text class="l" x="28" y="210" style="animation-delay:2.0s"><tspan class="muted">Shopify Plus · AI agents · e-commerce data platforms</tspan></text>
+<text class="l" x="28" y="248" style="animation-delay:2.5s"><tspan class="live">vini@buenno</tspan><tspan class="dim">:~$ </tspan><tspan class="ink">uptime</tspan></text>
+<text class="l" x="28" y="276" style="animation-delay:2.9s"><tspan class="live">● intern → engineering manager in under two years</tspan></text>
+<text class="l" x="28" y="314" style="animation-delay:3.4s"><tspan class="live">vini@buenno</tspan><tspan class="dim">:~$ </tspan><tspan class="ink cur">▋</tspan></text>
+</svg>
