@@ -36,6 +36,6 @@ All at Shakers, a Brazilian Shopify Plus agency.
 - [Developing Apps for Shopify](https://www.credly.com/badges/d787f97e-93f8-4157-b45c-5e5f76c2a4ed) · Shopify
 - [Shopify Development Fundamentals](https://www.credly.com/badges/a0e38d6c-e631-4c42-80e5-4cc7b5a47fbd) · Shopify
 
-```console
+```text
 vini@buenno:~$ exit
 ```
